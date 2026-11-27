@@ -49,11 +49,11 @@ Le compteur visible dans l’interface indique des cycles terminés, mais ne con
 <table>
   <tr>
     <td align="center">
-      <img src="media/readme/Coppelia2.PNG" alt="Transport et dépôt d'une pièce" width="420"/><br/>
+      <img src="media/Coppelia2.PNG" alt="Transport et dépôt d'une pièce" width="420"/><br/>
       <em>Transport et dépôt d’une pièce sur la table.</em>
     </td>
     <td align="center">
-      <img src="media/readme/Coppelia3.PNG" alt="Préhension d'une pièce par la pince RG2" width="420"/><br/>
+      <img src="media/Coppelia3.PNG" alt="Préhension d'une pièce par la pince RG2" width="420"/><br/>
       <em>Préhension d’une pièce sur le convoyeur.</em>
     </td>
   </tr>
